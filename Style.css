@@ -1,0 +1,37 @@
+body {
+  background-color: black;
+  font-family: Arial, Comic Sans MS;
+}
+
+h1 {
+  color: red;
+  text-align: center;
+}
+
+img {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin: 10px;
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ccc;
+}
